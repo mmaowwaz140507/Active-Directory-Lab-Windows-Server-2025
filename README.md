@@ -25,3 +25,7 @@ The Active Directory Users and Computers console is opened to manage domain user
 # DNS Manager
 <img width="1024" height="533" alt="4th" src="https://github.com/user-attachments/assets/444b5df3-ac67-479d-a788-21f9e22989af" />
 The DNS Manager console is opened to view and manage DNS server settings. DNS helps resolve domain names within the network.
+
+# Windows 10 Domain Join
+<img width="1361" height="702" alt="5th 2026-12-04 123726" src="https://github.com/user-attachments/assets/1a1856de-5585-49b0-8f37-f6bfb6577735" />
+The Windows 10 client computer has been successfully joined to the Active Directory domain. This allows centralised authentication and domain-based management.

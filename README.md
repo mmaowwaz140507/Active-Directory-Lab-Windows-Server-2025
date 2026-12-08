@@ -11,4 +11,12 @@ Client OS: Windows 10
 Virtualisation: Oracle VirtualBox
 Domain: handonlabs.lan
 
+## Labs
 
+Lab 01 – Active Directory Setup
+
+Lab 02 – AD Password Reset
+
+Lab 03 – User Account Unlock
+
+More hands-on labs will be added as I continue learning and practising.

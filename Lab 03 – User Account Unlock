@@ -1,0 +1,17 @@
+## Overview
+
+In this lab, I worked on managing user account lockouts in an Active Directory environment. I explored how account lockout policies work and how to identify a locked user account. I also practised unlocking the account using Active Directory Users and Computers and verified that the user could successfully log in again. This exercise helped me understand a common user account issue handled in IT support.
+
+Tasks Performed
+
+Checked Account Lockout Policy in Group Policy Management.
+
+Configured account lockout settings.
+
+Tested account lockout using a test user account.
+
+Identified the locked user account in Active Directory Users and Computers.
+
+Unlocked the user account.
+
+Verified successful login after unlocking the account.

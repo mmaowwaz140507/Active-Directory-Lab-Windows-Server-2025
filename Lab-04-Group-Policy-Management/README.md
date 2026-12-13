@@ -38,9 +38,7 @@ Tested the restriction on the Windows 10 client.
 
 Verified the applied policy using gpresult /r.
 
-<img width="1366" height="721" alt="16th (3)" src="https://github.com/user-attachments/assets/f7263939-8b2d-4eb6-83ea-d3e368e1ad72" />
-<img width="1182" height="739" alt="16th (2)" src="https://github.com/user-attachments/assets/87c9a589-8c6e-4a44-a98f-3a132c369de5" />
-<img width="1366" height="759" alt="16th (1)" src="https://github.com/user-attachments/assets/5da62471-9f62-4509-8e9b-6f244ff54a60" />
-<img width="1363" height="636" alt="15th" src="https://github.com/user-attachments/assets/1b05c7c2-0d35-410b-9aba-d5647b7d6319" />
-<img width="1357" height="637" alt="14th" src="https://github.com/user-attachments/assets/8651610c-4b21-41ac-9c4c-e76c39c1d4ab" />
-<img width="1364" height="660" alt="13th" src="https://github.com/user-attachments/assets/23f25874-0a62-4885-ab00-5c1d9e5bf6c5" />
+<img width="1363" height="636" alt="15th" src="https://github.com/user-attachments/assets/1a9c64a1-2131-4c11-aff2-7f2f5e76b319" />
+<img width="1357" height="637" alt="14th" src="https://github.com/user-attachments/assets/66c4d8dc-4ab5-4063-86fe-2060915b0815" />
+<img width="1364" height="660" alt="13th" src="https://github.com/user-attachments/assets/03ddbb75-061b-438e-a84e-7473146c7322" />
+

@@ -19,4 +19,6 @@ Lab 02 – AD Password Reset
 
 Lab 03 – User Account Unlock
 
+Lab-04-Group-Policy-Management
+
 More hands-on labs will be added as I continue learning and practising.
